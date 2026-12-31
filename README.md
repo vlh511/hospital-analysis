@@ -24,5 +24,5 @@ A practice project using Python, SQLite and SQL.
 
 
 
-!\[Total billed by treatment](chart.png)
+<img src="chart.png" width="600">
 
